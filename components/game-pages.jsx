@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { assetPath, gamePath, languages, reviewPath } from '../lib/site.mjs';
+import { getPrivacyPolicy, privacyPolicyPath } from '../lib/privacy-policies.mjs';
 import { SiteFrame } from './site-frame';
 
 function Cover({ game, className, priority = false }) {
@@ -78,6 +79,7 @@ export function GamePage({ game, lang }) {
             <div className="actions">
               {game.storeUrl && <a className="button button-primary" href={game.storeUrl}>{copy.store}</a>}
               {game.review && <Link className={`button ${game.storeUrl ? 'button-outline' : 'button-primary'}`} href={reviewPath(game)}>{copy.review}</Link>}
+              {getPrivacyPolicy(game.slug) && <Link className="button button-outline" href={privacyPolicyPath(game, lang)}>{copy.privacyPolicy}</Link>}
             </div>
           </div>
           <figure className="product-art">

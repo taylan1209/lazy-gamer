@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { assetPath, gamePath } from '../lib/site.mjs';
+import { getPrivacyPolicy, privacyPolicyPath } from '../lib/privacy-policies.mjs';
 import { SiteFrame } from './site-frame';
 
 function Recording({ recording }) {
@@ -37,6 +38,7 @@ export function ReviewPage({ game }) {
           <h1>App Review</h1>
           <p className="review-game">{game.title} <span>{game.platform}</span></p>
           {review.candidate && <p className="candidate">Review candidate {review.candidate}</p>}
+          {getPrivacyPolicy(game.slug) && <p className="review-policy-link"><Link className="inline-link" href={privacyPolicyPath(game, 'en')}>Privacy Policy</Link></p>}
           {!review.recording && <p className="pending-note"><strong>Physical-device recording pending.</strong> The gameplay details below describe the review candidate.</p>}
         </header>
         <div className="review-layout">

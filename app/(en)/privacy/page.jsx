@@ -1,11 +1,10 @@
-import { PrivacyPage } from '../../../components/privacy-page';
-import { featured } from '../../../lib/site.mjs';
+import { PrivacyIndex } from '../../../components/privacy-page';
 
 export const metadata = {
-  title: 'Privacy Policy | Rail Balance 3D Game | Lazy Gamer',
-  description: 'Privacy policy for Rail Balance 3D Game on iPhone and iPad.',
+  title: 'Privacy Policies | Lazy Gamer',
+  description: 'Find the privacy policy for each Lazy Gamer mobile game.',
 };
 
 export default function Page() {
-  return <PrivacyPage game={featured} lang="en" />;
+  return <PrivacyIndex lang="en" />;
 }

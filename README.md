@@ -21,7 +21,7 @@ Yeni bir oyun için `lib/games.json` dosyasına benzersiz bir `slug`, başlık, 
 
 - App Review sayfası `/games/rail-balance-3d/review/` adresinde. Sayfa 1.0.0 (13) aday derlemesinin özelliklerini belgeliyor.
 - Fiziksel cihaz videosu hazır olduğunda `review.recording` alanına `url`, `device`, `os` ve `build` değerlerini girin. Herkese açık bir HTTPS bağlantısı veya siteye eklenecek MP4 kullanılabilir. App Store Connect’e eklenen video için Notes metninde ek dosyanın adını belirtin.
-- Uygulamanın gizlilik politikası `/privacy/`, Türkçe kopyası `/tr/privacy/` adresinde. İçerik 1.0.0 (13) ile sınırlı.
+- `/privacy/` ve `/tr/privacy/` tüm oyunların gizlilik politikalarına yönlendirir. Rail Balance 3D Game’in politikası `/privacy/rail-balance-3d/`, Türkçe kopyası `/tr/privacy/rail-balance-3d/` adresinde. Yeni bir oyun için `lib/privacy-policies.mjs` dosyasına oyunun `slug` değeriyle iki dilde bir politika ekleyin.
 - App Store Connect için Notes taslağı ve hazırlık listesi yerel çalışma alanında, site deposunun dışında yer alıyor.
 
 ## Görseller

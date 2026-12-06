@@ -130,7 +130,18 @@ figure, p, h1, h2, h3 { margin: 0; }
 .evidence video { display: block; max-width: 100%; max-height: 34rem; margin-block: .7rem; background: #050807; }
 .inline-link { color: var(--green); text-decoration: underline; text-underline-offset: .2em; }
 .policy .review-head h1 { font-size: clamp(3.25rem, 8vw, 5.85rem); }
+.policy .review-head { max-width: 52rem; }
 .policy .evidence { max-width: 52rem; }
+.policy-game { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: .22em; }
+.policy-scope { max-width: 62ch; margin-top: .9rem; color: var(--muted); }
+.policy-links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; list-style: none; padding: 0; margin: .65rem 0 0; }
+.privacy-catalog { max-width: 52rem; list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: .75rem; }
+.privacy-entry { display: flex; justify-content: space-between; align-items: center; gap: .5rem 1rem; flex-wrap: wrap; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--surface); }
+.privacy-entry:hover { border-color: var(--green); background: var(--surface-raised); }
+.privacy-entry h2 { font-size: 1.18rem; }
+.privacy-entry p { color: var(--muted); font-size: .93rem; }
+.privacy-entry > span { color: var(--green); font-size: .93rem; font-weight: 700; }
+.review-policy-link { margin-top: .65rem; }
 
 @media (max-width: 44rem) {
   .hero { min-height: 32rem; align-items: end; }
