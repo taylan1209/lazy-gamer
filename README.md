@@ -1,24 +1,28 @@
 # Lazy Gamer
 
-Lazy Gamer’ın İngilizce ve Türkçe mobil oyun kataloğu. Rail Balance 3D Game, ilk oyun olarak ekli.
+Lazy Gamer’ın İngilizce ve Türkçe mobil oyun kataloğu. Rail Balance 3D Game, ilk oyun olarak ekli. Site Next.js App Router ile hazırlanır.
 
 ## Yerelde çalıştırma
 
 ```sh
-node build.mjs
-python3 -m http.server 8737 --bind 127.0.0.1 --directory dist
+npm ci
+npm run dev
 ```
 
-Tarayıcıda `http://127.0.0.1:8737` adresini açın. `dist/` klasörü, statik yayın için gereken tüm sayfaları ve görselleri içerir.
+Tarayıcıda `http://localhost:3000` adresini açın. `npm run build`, Next.js’in statik çıktısını `out/` klasörüne yazar.
 
-Yeni oyun için `src/games.json` dosyasına benzersiz bir `slug`, başlık, platform, açıklamalar ve kapak yolu ekleyin. Kapak ve varsa ekran görüntülerini `src/assets/` altında saklayın. Oyun, katalogda ve kendi sayfasında görünür. Doğrulanmış mağaza bağlantısı varsa `storeUrl` alanına eklenebilir.
+Yeni bir oyun için `lib/games.json` dosyasına benzersiz bir `slug`, başlık, platform, açıklamalar ve kapak yolu ekleyin. Kapak ve ekran görüntülerini `public/assets/` altında tutun. Oyun, katalogda ve kendi sayfasında görünür. Mağaza bağlantısını `storeUrl` alanına ekleyebilirsiniz.
+
+## Yayın
+
+`main` dalına gönderilen değişiklikler, GitHub Actions üzerinden [GitHub Pages](https://taylan1209.github.io/lazy-gamer/) sitesini günceller. İş akışı yayın adresinin dizin önekini GitHub Pages ayarlarından alır.
 
 ## Rail Balance 3D Game
 
 - App Review sayfası `/games/rail-balance-3d/review/` adresinde. Sayfa 1.0.0 (13) aday derlemesinin özelliklerini belgeliyor.
 - Fiziksel cihaz videosu hazır olduğunda `review.recording` alanına `url`, `device`, `os` ve `build` değerlerini girin. Herkese açık bir HTTPS bağlantısı veya siteye eklenecek MP4 kullanılabilir. App Store Connect’e eklenen video için Notes metninde ek dosyanın adını belirtin.
 - Uygulamanın gizlilik politikası `/privacy/`, Türkçe kopyası `/tr/privacy/` adresinde. İçerik 1.0.0 (13) ile sınırlı.
-- App Store Connect için yerel [Notes taslağı](../App-Store-Connect-Notes.txt) ve [hazırlık listesi](../review-hazirlik.md) bu klasörün dışında.
+- App Store Connect için Notes taslağı ve hazırlık listesi yerel çalışma alanında, site deposunun dışında yer alıyor.
 
 ## Görseller
 
