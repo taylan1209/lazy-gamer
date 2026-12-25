@@ -90,6 +90,7 @@ figure, p, h1, h2, h3 { margin: 0; }
 .review-banner h2 { font-size: 1.2rem; line-height: 1.25; }
 .review-banner p { color: var(--muted); margin-top: .32rem; }
 .review-banner .button { flex-shrink: 0; }
+.review-banner-actions { display: flex; flex-wrap: wrap; gap: .75rem; flex-shrink: 0; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 5.15rem; flex-wrap: wrap; padding-block: .5rem; }
 .footer-inner .brand { margin-right: auto; }
@@ -105,7 +106,7 @@ figure, p, h1, h2, h3 { margin: 0; }
 .gameplay { margin-top: clamp(2.75rem, 7vw, 5rem); }
 .gameplay .section-heading { margin-bottom: .7rem; }
 .gameplay > p { color: var(--muted); }
-.screenshots { display: grid; grid-template-columns: repeat(2, minmax(0, 16rem)); gap: clamp(.8rem, 4vw, 2rem); margin-top: 1.4rem; }
+.screenshots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: clamp(.8rem, 2.5vw, 1.5rem); margin-top: 1.4rem; }
 .screenshots figure { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; overflow: hidden; }
 .screenshots img { width: 100%; height: auto; }
 .screenshots figcaption { color: var(--text); padding: .6rem .8rem; font-size: .9rem; font-weight: 650; }
@@ -151,6 +152,7 @@ figure, p, h1, h2, h3 { margin: 0; }
   .hero h1 { font-size: clamp(3.6rem, 12vw, 5.25rem); }
   .product-grid, .review-layout { grid-template-columns: 1fr; }
   .product-image { aspect-ratio: 1.6; }
+  .screenshots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .review-nav { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); padding-bottom: .8rem; border-bottom: 1px solid var(--line); }
 }
 

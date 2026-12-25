@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 2622" width="1206" height="2622" role="img" aria-label="PAWZORBIT Battle Action preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1110"/>
+      <stop offset="52%" stop-color="#121d19"/>
+      <stop offset="100%" stop-color="#0b1110"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#cff65e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#cff65e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe074"/>
+      <stop offset="65%" stop-color="#e8a728"/>
+      <stop offset="100%" stop-color="#e8a728" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1206" height="2622" fill="url(#bg)"/>
+  <rect width="1206" height="2622" fill="url(#glow)"/>
+  <g fill="#f3f6ed" opacity="0.35">
+    <circle cx="148" cy="210" r="3"/><circle cx="390" cy="145" r="2.5"/><circle cx="885" cy="192" r="3"/>
+    <circle cx="1050" cy="340" r="2"/><circle cx="220" cy="480" r="2.5"/><circle cx="980" cy="610" r="3"/>
+    <circle cx="120" cy="790" r="2"/><circle cx="1090" cy="910" r="2.5"/><circle cx="310" cy="310" r="2"/>
+  </g>
+  <!-- Top HUD bar schematic -->
+  <rect x="72" y="132" width="1062" height="104" rx="28" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <rect x="116" y="164" width="210" height="40" rx="20" fill="#18231d" stroke="#cff65e" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="221" y="191" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">WAVE 6 / 8</text>
+  <text x="603" y="193" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" letter-spacing="3">ORBITAL RELAY NINE</text>
+  <rect x="978" y="156" width="52" height="52" rx="14" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+  <rect x="995" y="170" width="6" height="24" rx="2" fill="#f3f6ed"/><rect x="1007" y="170" width="6" height="24" rx="2" fill="#f3f6ed"/>
+  <rect x="1048" y="156" width="52" height="52" rx="14" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+  <circle cx="1074" cy="182" r="10" fill="none" stroke="#cff65e" stroke-width="3"/>
+
+  <!-- Alien invasion lanes -->
+  <g stroke="#33413a" stroke-width="2" stroke-dasharray="10 14" opacity="0.7">
+    <line x1="203" y1="300" x2="203" y2="1880"/>
+    <line x1="403" y1="300" x2="403" y2="1880"/>
+    <line x1="603" y1="300" x2="603" y2="1880"/>
+    <line x1="803" y1="300" x2="803" y2="1880"/>
+    <line x1="1003" y1="300" x2="1003" y2="1880"/>
+  </g>
+  <!-- Alien silhouettes -->
+  <g>
+    <ellipse cx="403" cy="460" rx="76" ry="28" fill="#23332d" stroke="#cff65e" stroke-width="3"/>
+    <ellipse cx="403" cy="442" rx="38" ry="20" fill="#cff65e" fill-opacity="0.35"/>
+    <ellipse cx="803" cy="590" rx="88" ry="32" fill="#23332d" stroke="#f27457" stroke-width="3"/>
+    <ellipse cx="803" cy="570" rx="44" ry="22" fill="#f27457" fill-opacity="0.38"/>
+    <ellipse cx="603" cy="760" rx="72" ry="26" fill="#23332d" stroke="#cff65e" stroke-width="3"/>
+    <ellipse cx="603" cy="744" rx="34" ry="18" fill="#cff65e" fill-opacity="0.35"/>
+    <!-- Laser trajectories -->
+    <line x1="603" y1="1150" x2="603" y2="790" stroke="#cff65e" stroke-width="6" stroke-linecap="round"/>
+    <line x1="403" y1="1150" x2="403" y2="494" stroke="#cff65e" stroke-width="5" stroke-dasharray="20 18" stroke-linecap="round" opacity="0.85"/>
+    <line x1="803" y1="1380" x2="803" y2="628" stroke="#ffe074" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- 3-Row 15-Pad Defense Deck -->
+  <g>
+    <!-- Row 1 -->
+    <circle cx="203" cy="1160" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="403" cy="1160" r="68" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+    <circle cx="603" cy="1160" r="68" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <circle cx="803" cy="1160" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="1003" cy="1160" r="68" fill="#18231d" stroke="#ffe074" stroke-width="4"/>
+    <!-- Row 2 -->
+    <circle cx="203" cy="1380" r="68" fill="#18231d" stroke="#ffe074" stroke-width="4"/>
+    <circle cx="403" cy="1380" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="603" cy="1380" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="803" cy="1380" r="68" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+    <circle cx="1003" cy="1380" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <!-- Row 3 -->
+    <circle cx="203" cy="1600" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="403" cy="1600" r="68" fill="#18231d" stroke="#ffe074" stroke-width="4"/>
+    <circle cx="603" cy="1600" r="68" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+    <circle cx="803" cy="1600" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <circle cx="1003" cy="1600" r="68" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <!-- Hero / Bowl icons -->
+    <circle cx="403" cy="1160" r="30" fill="#cff65e" fill-opacity="0.25" stroke="#cff65e" stroke-width="3"/>
+    <circle cx="603" cy="1160" r="32" fill="#cff65e" fill-opacity="0.32" stroke="#cff65e" stroke-width="3"/>
+    <circle cx="803" cy="1380" r="30" fill="#cff65e" fill-opacity="0.25" stroke="#cff65e" stroke-width="3"/>
+    <circle cx="603" cy="1600" r="30" fill="#cff65e" fill-opacity="0.25" stroke="#cff65e" stroke-width="3"/>
+    <ellipse cx="203" cy="1388" rx="34" ry="18" fill="#ffe074" fill-opacity="0.32" stroke="#ffe074" stroke-width="3"/>
+    <ellipse cx="403" cy="1608" rx="34" ry="18" fill="#ffe074" fill-opacity="0.32" stroke="#ffe074" stroke-width="3"/>
+    <ellipse cx="1003" cy="1168" rx="34" ry="18" fill="#ffe074" fill-opacity="0.32" stroke="#ffe074" stroke-width="3"/>
+  </g>
+
+  <!-- Golden Kibble Core -->
+  <circle cx="603" cy="1910" r="145" fill="url(#core)" opacity="0.28"/>
+  <rect x="132" y="1836" width="942" height="128" rx="32" fill="#121b18" stroke="#ffe074" stroke-opacity="0.65" stroke-width="3"/>
+  <circle cx="222" cy="1900" r="34" fill="#ffe074" fill-opacity="0.25" stroke="#ffe074" stroke-width="4"/>
+  <text x="290" y="1892" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">GOLDEN KIBBLE CORE</text>
+  <rect x="290" y="1912" width="710" height="22" rx="11" fill="#18231d"/>
+  <rect x="290" y="1912" width="600" height="22" rx="11" fill="#cff65e"/>
+
+  <!-- Skill deck dock -->
+  <g>
+    <rect x="82" y="2038" width="234" height="156" rx="26" fill="#121b18" stroke="#cff65e" stroke-width="3"/>
+    <rect x="352" y="2038" width="234" height="156" rx="26" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+    <rect x="622" y="2038" width="234" height="156" rx="26" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+    <rect x="892" y="2038" width="234" height="156" rx="26" fill="#121b18" stroke="#ffe074" stroke-width="3"/>
+    <text x="199" y="2128" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">MISO</text>
+    <text x="469" y="2128" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">BOLT</text>
+    <text x="739" y="2128" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">ORBIT</text>
+    <text x="1009" y="2128" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">BOWL</text>
+  </g>
+
+  <!-- Editorial caption footer -->
+  <line x1="96" y1="2308" x2="1110" y2="2308" stroke="#33413a" stroke-width="2"/>
+  <text x="603" y="2400" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="3">BATTLE ACTION</text>
+  <text x="603" y="2470" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">PAWZORBIT · 60 FPS PORTRAIT PREVIEW (1206 × 2622)</text>
+</svg>

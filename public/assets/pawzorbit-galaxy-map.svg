@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 2622" width="1206" height="2622" role="img" aria-label="PAWZORBIT 50-Stage Galaxy Map preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1110"/>
+      <stop offset="50%" stop-color="#121b18"/>
+      <stop offset="100%" stop-color="#0b1110"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="55%" cy="38%" r="46%">
+      <stop offset="0%" stop-color="#cff65e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b1110" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1206" height="2622" fill="url(#bg)"/>
+  <rect width="1206" height="2622" fill="url(#nebula)"/>
+
+  <!-- Stars -->
+  <g fill="#f3f6ed" opacity="0.4">
+    <circle cx="140" cy="260" r="3"/><circle cx="980" cy="240" r="3"/><circle cx="260" cy="610" r="2.5"/>
+    <circle cx="1040" cy="790" r="3"/><circle cx="160" cy="1190" r="2.5"/><circle cx="960" cy="1460" r="3"/>
+    <circle cx="240" cy="1790" r="3"/><circle cx="1010" cy="1920" r="2.5"/>
+  </g>
+
+  <!-- Sector progress header -->
+  <rect x="116" y="150" width="974" height="128" rx="30" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="176" y="206" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="2">10 COSMIC SECTORS</text>
+  <text x="176" y="248" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">50 HANDCRAFTED STAGES</text>
+  <rect x="820" y="182" width="224" height="64" rx="20" fill="#18231d" stroke="#ffe074" stroke-width="2.5"/>
+  <text x="932" y="224" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">★ 150 MAX</text>
+
+  <!-- Winding galactic campaign route -->
+  <path d="M 280 1930 C 280 1760, 920 1760, 920 1580 C 920 1400, 280 1400, 280 1220 C 280 1040, 920 1040, 920 860 C 920 680, 280 680, 280 510 C 280 410, 603 390, 603 390"
+        fill="none" stroke="#33413a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 280 1930 C 280 1760, 920 1760, 920 1580 C 920 1400, 280 1400, 280 1220"
+        fill="none" stroke="#cff65e" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Stage Nodes -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-weight="800" text-anchor="middle">
+    <!-- Boss 50 -->
+    <circle cx="603" cy="400" r="78" fill="#18231d" stroke="#f27457" stroke-width="6"/>
+    <text x="603" y="395" fill="#f27457" font-size="24">BOSS</text>
+    <text x="603" y="432" fill="#f3f6ed" font-size="38">50</text>
+    <!-- Stage 40 -->
+    <circle cx="280" cy="540" r="62" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <text x="280" y="553" fill="#b3c2b7" font-size="34">40</text>
+    <!-- Stage 30 -->
+    <circle cx="920" cy="860" r="62" fill="#121b18" stroke="#33413a" stroke-width="4"/>
+    <text x="920" y="873" fill="#b3c2b7" font-size="34">30</text>
+    <!-- Stage 26 (3 rows unlock) -->
+    <circle cx="603" cy="1040" r="68" fill="#18231d" stroke="#ffe074" stroke-width="4"/>
+    <text x="603" y="1036" fill="#ffe074" font-size="20">15 PADS</text>
+    <text x="603" y="1070" fill="#f3f6ed" font-size="34">26</text>
+    <!-- Stage 15 Boss -->
+    <circle cx="280" cy="1220" r="68" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <text x="280" y="1216" fill="#cff65e" font-size="20">BOSS</text>
+    <text x="280" y="1250" fill="#f3f6ed" font-size="34">15</text>
+    <!-- Stage 6 (2 rows unlock) -->
+    <circle cx="920" cy="1580" r="68" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <text x="920" y="1576" fill="#cff65e" font-size="20">10 PADS</text>
+    <text x="920" y="1610" fill="#f3f6ed" font-size="34">06</text>
+    <!-- Stage 1 -->
+    <circle cx="280" cy="1930" r="74" fill="#cff65e"/>
+    <text x="280" y="1922" fill="#172007" font-size="22">STAGE</text>
+    <text x="280" y="1960" fill="#172007" font-size="40">01</text>
+  </g>
+
+  <!-- Mode chips -->
+  <rect x="116" y="2082" width="468" height="120" rx="26" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="350" y="2136" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">ENDLESS ORBIT</text>
+  <text x="350" y="2174" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">Personal wave records</text>
+
+  <rect x="622" y="2082" width="468" height="120" rx="26" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="856" y="2136" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">WEEKLY FESTIVAL</text>
+  <text x="856" y="2174" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">Resets every Monday</text>
+
+  <line x1="96" y1="2308" x2="1110" y2="2308" stroke="#33413a" stroke-width="2"/>
+  <text x="603" y="2400" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="3">50-STAGE GALAXY MAP</text>
+  <text x="603" y="2470" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">PAWZORBIT · 60 FPS PORTRAIT PREVIEW (1206 × 2622)</text>
+</svg>

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { gamePath, languages } from '../lib/site.mjs';
+import { gamePath, languages, reviewPath } from '../lib/site.mjs';
 import { gamesWithPolicies, getPrivacyPolicy, privacyIndexPath, privacyPolicyPath } from '../lib/privacy-policies.mjs';
 import { SiteFrame } from './site-frame';
 
@@ -52,7 +52,7 @@ export async function PrivacyPage({ params, lang }) {
   const copy = languages[lang];
 
   return (
-    <SiteFrame lang={lang} switchUrl={privacyPolicyPath(game, copy.switchLang)}>
+    <SiteFrame lang={lang} switchUrl={privacyPolicyPath(game, copy.switchLang)} reviewUrl={game.review ? reviewPath(game) : undefined}>
       <article className="shell review-page policy">
         <Link className="breadcrumb" href={privacyIndexPath(lang)}>{copy.privacyIndex}</Link>
         <header className="review-head">

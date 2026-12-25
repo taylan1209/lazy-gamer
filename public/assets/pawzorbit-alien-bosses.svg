@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 2622" width="1206" height="2622" role="img" aria-label="PAWZORBIT Giant Alien Bosses preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1110"/>
+      <stop offset="42%" stop-color="#1d181a"/>
+      <stop offset="100%" stop-color="#0b1110"/>
+    </linearGradient>
+    <radialGradient id="bossGlow" cx="50%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#f27457" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#cff65e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b1110" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1206" height="2622" fill="url(#bg)"/>
+  <rect width="1206" height="2622" fill="url(#bossGlow)"/>
+
+  <!-- Boss warning banner -->
+  <rect x="116" y="150" width="974" height="148" rx="30" fill="#121b18" stroke="#f27457" stroke-width="3.5"/>
+  <text x="603" y="210" text-anchor="middle" fill="#f27457" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" letter-spacing="4">WARNING · EVERY 5TH STAGE</text>
+  <rect x="176" y="236" width="854" height="28" rx="14" fill="#18231d"/>
+  <rect x="176" y="236" width="612" height="28" rx="14" fill="#f27457"/>
+
+  <!-- Giant Alien Boss Schematic -->
+  <g>
+    <!-- Energy rings -->
+    <ellipse cx="603" cy="960" rx="440" ry="150" fill="none" stroke="#f27457" stroke-opacity="0.4" stroke-width="4" stroke-dasharray="18 14"/>
+    <ellipse cx="603" cy="960" rx="355" ry="116" fill="#231c1e" stroke="#f27457" stroke-width="6"/>
+    <!-- Dome -->
+    <path d="M 390 925 C 390 680, 816 680, 816 925 Z" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <!-- Glowing eyes -->
+    <ellipse cx="515" cy="842" rx="38" ry="22" fill="#cff65e"/>
+    <ellipse cx="691" cy="842" rx="38" ry="22" fill="#cff65e"/>
+    <!-- Tractor beam -->
+    <polygon points="480,1076 726,1076 880,1520 326,1520" fill="#f27457" fill-opacity="0.13"/>
+    <!-- Boss pods -->
+    <circle cx="348" cy="960" r="24" fill="#ffe074"/>
+    <circle cx="603" cy="1008" r="28" fill="#ffe074"/>
+    <circle cx="858" cy="960" r="24" fill="#ffe074"/>
+  </g>
+
+  <!-- Defense volley arcs from heroes below -->
+  <g stroke-linecap="round">
+    <line x1="250" y1="1840" x2="480" y2="1080" stroke="#cff65e" stroke-width="7"/>
+    <line x1="603" y1="1840" x2="603" y2="1080" stroke="#ffe074" stroke-width="8"/>
+    <line x1="956" y1="1840" x2="726" y2="1080" stroke="#cff65e" stroke-width="7"/>
+  </g>
+
+  <!-- Active Hero Defenders -->
+  <g>
+    <circle cx="250" cy="1870" r="82" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <circle cx="603" cy="1870" r="88" fill="#18231d" stroke="#ffe074" stroke-width="5"/>
+    <circle cx="956" cy="1870" r="82" fill="#18231d" stroke="#cff65e" stroke-width="5"/>
+    <text x="250" y="1882" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">NOVA</text>
+    <text x="603" y="1882" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">MISO</text>
+    <text x="956" y="1882" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">LUMA</text>
+  </g>
+
+  <rect x="176" y="2060" width="854" height="120" rx="28" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="603" y="2132" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">10 SECTOR BOSS ENCOUNTERS · STAGES 5–50</text>
+
+  <line x1="96" y1="2308" x2="1110" y2="2308" stroke="#33413a" stroke-width="2"/>
+  <text x="603" y="2400" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="3">GIANT ALIEN BOSSES</text>
+  <text x="603" y="2470" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">PAWZORBIT · 60 FPS PORTRAIT PREVIEW (1206 × 2622)</text>
+</svg>

@@ -40,7 +40,11 @@ export function HomePage({ games, lang }) {
       </section>
       <aside className="shell review-banner" aria-labelledby="review-heading">
         <div><h2 id="review-heading">App Store Review</h2><p>{copy.reviewNote}</p></div>
-        <Link className="button button-outline" href={reviewPath(featured)}>{copy.review}</Link>
+        <div className="review-banner-actions">
+          {games.filter(game => game.review).map(game => (
+            <Link className="button button-outline" key={game.slug} href={reviewPath(game)}>{game.title}</Link>
+          ))}
+        </div>
       </aside>
     </SiteFrame>
   );
@@ -49,15 +53,16 @@ export function HomePage({ games, lang }) {
 function GameplayGallery({ game, lang }) {
   if (!game.screenshots?.length) return null;
   const copy = languages[lang];
+  const note = game.gameplayNote?.[lang] ?? copy.gameplayNote;
   return (
     <section className="gameplay" aria-labelledby="gameplay-heading">
       <div className="section-heading"><h2 id="gameplay-heading">{copy.gameplay}</h2><div /></div>
-      <p>{copy.gameplayNote}</p>
+      <p>{note}</p>
       <div className="screenshots">
         {game.screenshots.map(shot => (
           <figure key={shot.src}>
-            <img src={assetPath(shot.src)} alt={shot.alt[lang]} width="384" height="802" loading="lazy" decoding="async" />
-            <figcaption>{shot.title}</figcaption>
+            <img src={assetPath(shot.src)} alt={shot.alt[lang]} width={shot.width ?? 384} height={shot.height ?? 802} loading="lazy" decoding="async" />
+            <figcaption>{typeof shot.title === 'string' ? shot.title : shot.title[lang]}</figcaption>
           </figure>
         ))}
       </div>
@@ -68,7 +73,7 @@ function GameplayGallery({ game, lang }) {
 export function GamePage({ game, lang }) {
   const copy = languages[lang];
   return (
-    <SiteFrame lang={lang} switchUrl={gamePath(game, copy.switchLang)}>
+    <SiteFrame lang={lang} switchUrl={gamePath(game, copy.switchLang)} reviewUrl={game.review ? reviewPath(game) : undefined}>
       <article className="shell product">
         <Link className="breadcrumb" href={`${copy.home}#games`}>{copy.back}</Link>
         <div className="product-grid">

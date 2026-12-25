@@ -10,10 +10,10 @@ function Brand({ home }) {
   );
 }
 
-export function SiteFrame({ lang, current, switchUrl, children }) {
+export function SiteFrame({ lang, current, switchUrl, reviewUrl, children }) {
   const copy = languages[lang];
   const library = `${copy.home}#games`;
-  const review = reviewPath(featured);
+  const review = reviewUrl || reviewPath(featured);
   return (
     <>
       <a className="skip-link" href="#main">{copy.skip}</a>

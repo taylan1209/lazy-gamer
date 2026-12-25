@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 2622" width="1206" height="2622" role="img" aria-label="PAWZORBIT Bowls and Synergies preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1110"/>
+      <stop offset="50%" stop-color="#14201a"/>
+      <stop offset="100%" stop-color="#0b1110"/>
+    </linearGradient>
+    <radialGradient id="synergyGlow" cx="50%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#ffe074" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#cff65e" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0b1110" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1206" height="2622" fill="url(#bg)"/>
+  <rect width="1206" height="2622" fill="url(#synergyGlow)"/>
+
+  <!-- Header pill -->
+  <rect x="268" y="160" width="670" height="84" rx="42" fill="#121b18" stroke="#cff65e" stroke-opacity="0.55" stroke-width="3"/>
+  <text x="603" y="213" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="3">ECONOMY &amp; PARTNER SYNERGY</text>
+
+  <!-- Flow diagram: Bowl + Kibble -> +20 pts -> Hero Synergy -->
+  <g>
+    <!-- Step 1: Empty Bowl -->
+    <rect x="116" y="340" width="440" height="310" rx="34" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+    <ellipse cx="336" cy="472" rx="112" ry="52" fill="#18231d" stroke="#b3c2b7" stroke-width="6"/>
+    <ellipse cx="336" cy="456" rx="82" ry="30" fill="#0b1110" stroke="#33413a" stroke-width="3"/>
+    <text x="336" y="576" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800">EMPTY BOWL</text>
+    <text x="336" y="618" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">20 PTS</text>
+
+    <!-- Plus sign -->
+    <text x="603" y="514" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="70" font-weight="800">+</text>
+
+    <!-- Step 2: Cosmic Kibble -->
+    <rect x="650" y="340" width="440" height="310" rx="34" fill="#121b18" stroke="#ffe074" stroke-opacity="0.7" stroke-width="3"/>
+    <circle cx="870" cy="468" r="56" fill="#ffe074" fill-opacity="0.2" stroke="#ffe074" stroke-width="5"/>
+    <polygon points="870,428 882,456 912,460 888,480 894,510 870,494 846,510 852,480 828,460 858,456" fill="#ffe074"/>
+    <text x="870" y="576" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800">KIBBLE REFILL</text>
+    <text x="870" y="618" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">25 PTS → +20 / CYCLE</text>
+  </g>
+
+  <!-- Synergy Orbit Visual -->
+  <circle cx="603" cy="1320" r="420" fill="none" stroke="#33413a" stroke-width="3" stroke-dasharray="14 14"/>
+  <circle cx="603" cy="1320" r="290" fill="#cff65e" fill-opacity="0.06" stroke="#cff65e" stroke-width="4"/>
+
+  <!-- Connecting synergy lines -->
+  <line x1="603" y1="1320" x2="310" y2="1120" stroke="#cff65e" stroke-width="6"/>
+  <line x1="603" y1="1320" x2="896" y2="1120" stroke="#cff65e" stroke-width="6"/>
+  <line x1="603" y1="1320" x2="603" y2="1650" stroke="#ffe074" stroke-width="6" stroke-dasharray="16 12"/>
+
+  <!-- Center Filled Bowl Node -->
+  <circle cx="603" cy="1320" r="118" fill="#18231d" stroke="#ffe074" stroke-width="6"/>
+  <ellipse cx="603" cy="1334" rx="68" ry="30" fill="#ffe074" fill-opacity="0.32" stroke="#ffe074" stroke-width="5"/>
+  <text x="603" y="1302" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800">+20</text>
+
+  <!-- Partner Nodes -->
+  <circle cx="310" cy="1120" r="96" fill="#121b18" stroke="#cff65e" stroke-width="5"/>
+  <text x="310" y="1114" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">MISO</text>
+  <text x="310" y="1152" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">TEMPO</text>
+
+  <circle cx="896" cy="1120" r="96" fill="#121b18" stroke="#cff65e" stroke-width="5"/>
+  <text x="896" y="1114" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">BOLT</text>
+  <text x="896" y="1152" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">FOCUS</text>
+
+  <circle cx="603" cy="1650" r="96" fill="#121b18" stroke="#ffe074" stroke-width="5"/>
+  <text x="603" y="1644" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">ORBIT</text>
+  <text x="603" y="1682" text-anchor="middle" fill="#ffe074" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">SYNERGY</text>
+
+  <!-- Hold-to-inspect callout -->
+  <rect x="136" y="1910" width="934" height="210" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="603" y="1992" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">HOLD SKILL TO INSPECT RANGE</text>
+  <text x="603" y="2058" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">Preview Tempo/Focus buffs &amp; adjacent partner combos</text>
+
+  <line x1="96" y1="2308" x2="1110" y2="2308" stroke="#33413a" stroke-width="2"/>
+  <text x="603" y="2400" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="3">BOWLS &amp; SYNERGIES</text>
+  <text x="603" y="2470" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">PAWZORBIT · 60 FPS PORTRAIT PREVIEW (1206 × 2622)</text>
+</svg>

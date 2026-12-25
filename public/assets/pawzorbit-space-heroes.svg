@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206 2622" width="1206" height="2622" role="img" aria-label="PAWZORBIT 9 Space Heroes preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1110"/>
+      <stop offset="50%" stop-color="#131f1a"/>
+      <stop offset="100%" stop-color="#0b1110"/>
+    </linearGradient>
+  </defs>
+  <rect width="1206" height="2622" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect x="116" y="150" width="974" height="128" rx="30" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+  <text x="603" y="206" text-anchor="middle" fill="#cff65e" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="3">ORBITAL CREW ROSTER</text>
+  <text x="603" y="248" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">9 SPACE CATS &amp; DOGS · TEMPO / FOCUS</text>
+
+  <!-- 3x3 Hero Cards -->
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <!-- Row 1: Starters -->
+    <g>
+      <rect x="108" y="360" width="306" height="530" rx="32" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+      <circle cx="261" cy="540" r="88" fill="#121b18" stroke="#cff65e" stroke-width="4"/>
+      <polygon points="195,480 218,430 245,468" fill="#cff65e" fill-opacity="0.4"/>
+      <polygon points="327,480 304,430 277,468" fill="#cff65e" fill-opacity="0.4"/>
+      <text x="261" y="710" fill="#f3f6ed" font-size="38" font-weight="800">MISO</text>
+      <text x="261" y="758" fill="#cff65e" font-size="24" font-weight="700">STARTER</text>
+      <rect x="164" y="796" width="194" height="48" rx="24" fill="#121b18" stroke="#33413a" stroke-width="2"/>
+      <text x="261" y="828" fill="#b3c2b7" font-size="22" font-weight="700">TEMPO · FOCUS</text>
+    </g>
+    <g>
+      <rect x="450" y="360" width="306" height="530" rx="32" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+      <circle cx="603" cy="540" r="88" fill="#121b18" stroke="#cff65e" stroke-width="4"/>
+      <ellipse cx="534" cy="496" rx="24" ry="44" fill="#cff65e" fill-opacity="0.35"/>
+      <ellipse cx="672" cy="496" rx="24" ry="44" fill="#cff65e" fill-opacity="0.35"/>
+      <text x="603" y="710" fill="#f3f6ed" font-size="38" font-weight="800">BOLT</text>
+      <text x="603" y="758" fill="#cff65e" font-size="24" font-weight="700">STARTER</text>
+      <rect x="506" y="796" width="194" height="48" rx="24" fill="#121b18" stroke="#33413a" stroke-width="2"/>
+      <text x="603" y="828" fill="#b3c2b7" font-size="22" font-weight="700">TEMPO · FOCUS</text>
+    </g>
+    <g>
+      <rect x="792" y="360" width="306" height="530" rx="32" fill="#18231d" stroke="#cff65e" stroke-width="4"/>
+      <circle cx="945" cy="540" r="88" fill="#121b18" stroke="#cff65e" stroke-width="4"/>
+      <ellipse cx="945" cy="540" rx="112" ry="30" fill="none" stroke="#ffe074" stroke-width="4" transform="rotate(-18 945 540)"/>
+      <text x="945" y="710" fill="#f3f6ed" font-size="38" font-weight="800">ORBIT</text>
+      <text x="945" y="758" fill="#cff65e" font-size="24" font-weight="700">STARTER</text>
+      <rect x="848" y="796" width="194" height="48" rx="24" fill="#121b18" stroke="#33413a" stroke-width="2"/>
+      <text x="945" y="828" fill="#b3c2b7" font-size="22" font-weight="700">TEMPO · FOCUS</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g>
+      <rect x="108" y="936" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="261" cy="1116" r="84" fill="#18231d" stroke="#ffe074" stroke-width="3.5"/>
+      <text x="261" y="1286" fill="#f3f6ed" font-size="38" font-weight="800">VELVET</text>
+      <text x="261" y="1334" fill="#ffe074" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="164" y="1372" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="261" y="1404" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+    <g>
+      <rect x="450" y="936" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="603" cy="1116" r="84" fill="#18231d" stroke="#ffe074" stroke-width="3.5"/>
+      <text x="603" y="1286" fill="#f3f6ed" font-size="38" font-weight="800">WAFFLE</text>
+      <text x="603" y="1334" fill="#ffe074" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="506" y="1372" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="603" y="1404" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+    <g>
+      <rect x="792" y="936" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="945" cy="1116" r="84" fill="#18231d" stroke="#ffe074" stroke-width="3.5"/>
+      <text x="945" y="1286" fill="#f3f6ed" font-size="38" font-weight="800">NOVA</text>
+      <text x="945" y="1334" fill="#ffe074" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="848" y="1372" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="945" y="1404" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g>
+      <rect x="108" y="1512" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="261" cy="1692" r="84" fill="#18231d" stroke="#cff65e" stroke-opacity="0.65" stroke-width="3.5"/>
+      <text x="261" y="1862" fill="#f3f6ed" font-size="38" font-weight="800">PIKO</text>
+      <text x="261" y="1910" fill="#b3c2b7" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="164" y="1948" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="261" y="1980" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+    <g>
+      <rect x="450" y="1512" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="603" cy="1692" r="84" fill="#18231d" stroke="#cff65e" stroke-opacity="0.65" stroke-width="3.5"/>
+      <text x="603" y="1862" fill="#f3f6ed" font-size="38" font-weight="800">LUMA</text>
+      <text x="603" y="1910" fill="#b3c2b7" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="506" y="1948" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="603" y="1980" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+    <g>
+      <rect x="792" y="1512" width="306" height="530" rx="32" fill="#121b18" stroke="#33413a" stroke-width="3"/>
+      <circle cx="945" cy="1692" r="84" fill="#18231d" stroke="#cff65e" stroke-opacity="0.65" stroke-width="3.5"/>
+      <text x="945" y="1862" fill="#f3f6ed" font-size="38" font-weight="800">MOCHI</text>
+      <text x="945" y="1910" fill="#b3c2b7" font-size="24" font-weight="700">STAGE 4+ CREW</text>
+      <rect x="848" y="1948" width="194" height="48" rx="24" fill="#18231d" stroke="#33413a" stroke-width="2"/>
+      <text x="945" y="1980" fill="#b3c2b7" font-size="22" font-weight="700">UPGRADEABLE</text>
+    </g>
+  </g>
+
+  <line x1="96" y1="2308" x2="1110" y2="2308" stroke="#33413a" stroke-width="2"/>
+  <text x="603" y="2400" text-anchor="middle" fill="#f3f6ed" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="3">9 SPACE HEROES</text>
+  <text x="603" y="2470" text-anchor="middle" fill="#b3c2b7" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">PAWZORBIT · 60 FPS PORTRAIT PREVIEW (1206 × 2622)</text>
+</svg>

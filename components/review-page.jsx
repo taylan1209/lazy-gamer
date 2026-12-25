@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { assetPath, gamePath } from '../lib/site.mjs';
+import { assetPath, gamePath, reviewPath } from '../lib/site.mjs';
 import { getPrivacyPolicy, privacyPolicyPath } from '../lib/privacy-policies.mjs';
 import { SiteFrame } from './site-frame';
 
@@ -30,14 +30,14 @@ export function ReviewPage({ game }) {
   ];
 
   return (
-    <SiteFrame lang="en" current="review">
+    <SiteFrame lang="en" current="review" reviewUrl={reviewPath(game)}>
       <article className="shell review-page">
         <Link className="breadcrumb" href={gamePath(game)}>{game.title}</Link>
         <header className="review-head">
           <p className="eyebrow"><span />Apple App Store · Guideline 2.1</p>
           <h1>App Review</h1>
           <p className="review-game">{game.title} <span>{game.platform}</span></p>
-          {review.candidate && <p className="candidate">Review candidate {review.candidate}</p>}
+          {review.candidate && <p className="candidate">Review candidate {review.candidate}{review.bundleId ? ` · ${review.bundleId}` : ''}</p>}
           {getPrivacyPolicy(game.slug) && <p className="review-policy-link"><Link className="inline-link" href={privacyPolicyPath(game, 'en')}>Privacy Policy</Link></p>}
           {!review.recording && <p className="pending-note"><strong>Physical-device recording pending.</strong> The gameplay details below describe the review candidate.</p>}
         </header>
